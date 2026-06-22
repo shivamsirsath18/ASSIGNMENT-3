@@ -1,0 +1,6 @@
+Q2
+Ans
+
+............Function without parameters :- these are the functions which do not have parameters , means when we define a function after the function name there are empty brackets....() it indicates no parameters has passed
+
+............Function with parameters :- these are the functions in which the user has passed some parameters it can be one or many , means when a function is defined in brackets...(--,--) some parameters has passed as per the need of the block of program/code.

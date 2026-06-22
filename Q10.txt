@@ -1,0 +1,3 @@
+Q10
+Ans
+.........python manages memory automatically as , it allocates memory when object is created and it frees unused memory using garbage collection process, so programmers not required to allocate memory manually.. 

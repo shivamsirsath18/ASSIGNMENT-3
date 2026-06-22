@@ -1,0 +1,4 @@
+Q1
+Ans
+
+..........User defined functions are those functions which are created by user for doing specific work and to run one block of code repetitively when the function is called.

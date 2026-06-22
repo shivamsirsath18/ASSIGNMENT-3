@@ -1,0 +1,11 @@
+Q7
+Ans
+
+.............output...
+
+         <class 'int'>
+         <class 'float'>
+         <class 'str'>
+     
+     this feature demonstrate   ........python is DYNAMICALLY typed language ,  we do not need to specify the data type before the variable , the variables are loosely coupled..
+        

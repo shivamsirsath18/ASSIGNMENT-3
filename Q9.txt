@@ -1,0 +1,5 @@
+Q9
+Ans
+.........x=10
+         x="ten"
+         > is allowed in python....as .python is DYNAMICALLY typed language ,  we do not need to specify the data type before the variable , the variables are loosely coupled..it assigns the data type according to given input

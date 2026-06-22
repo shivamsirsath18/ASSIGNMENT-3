@@ -1,0 +1,6 @@
+Q8
+
+Ans 
+
+
+..........the code works without declaration because the python is  DYNAMICALLY typed language where as C and java are statically typed and variables are tightly coupled and in python the variables are loosely coupled..

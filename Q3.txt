@@ -1,0 +1,23 @@
+Q3
+Ans
+
+
+.......         def fun():
+                   x=10
+                   print(x)
+
+                fun() 
+                print(x)
+
+     OUTPUT:-
+
+		10
+               Traceback (most recent call last):
+               File "c:\Users\deshm\OneDrive\Desktop\assignment3\Q3.py", line 6, in <module>
+               print(x)
+                     ^
+               NameError: name 'x' is not defined
+
+
+
+    Explain:-   as we can see the 10 is printed at staring of execution because the function fun() is executed properly and the error x is not defined is coming because the variable x is defined inside the function block and not outside the function , so we need different variable x outside the function which is no defined and due to which error has occur.
